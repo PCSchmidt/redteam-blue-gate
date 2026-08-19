@@ -2,7 +2,7 @@
 
 A sandboxed red-team / blue-team loop that only logs findings the Evaluator accepts as real.
 
-**Status:** Scaffolding – Phase 0 — **last in the build sequence**
+**Status:** Scaffolding – Phase 0 — **last in the build sequence** (family paused 2026-08-19; do not start)
 
 Built on Meridian’s gate + independent Evaluator contracts. Hallucinated “vulnerabilities” must not become tickets or PRs.
 
